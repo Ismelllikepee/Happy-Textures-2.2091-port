@@ -44,7 +44,7 @@ jobs:
           bindings: geode-sdk/bindings
           bindings-ref: main
           combine: true
-          ccache-variant: none
+          ccache-variant: ''
           target: ${{ matrix.config.target }}
 
   package:
